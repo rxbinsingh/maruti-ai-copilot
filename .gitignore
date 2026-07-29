@@ -1,0 +1,23 @@
+# ── never commit: confidential inspection data / OCR of Secret documents ──
+*.pdf
+*.xlsx
+*.xls
+.ocr_cache/
+data/
+documents/
+
+# ── large model binaries ──
+*.gguf
+models/
+*.safetensors
+*.onnx
+
+# ── python / tooling ──
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
